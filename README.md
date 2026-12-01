@@ -28,7 +28,12 @@ The game has four rooms, and each one is solved by a different algorithm, so you
 ---
 
 ## How to Run
-1. Install Python 3.13+ and Pygame.
-2. Run the game:
+1. Install Python 3.
+2. Install the required packages:
    ```bash
-   python main.py
+   pip install -r requirements.txt
+   ```
+3. Run the game from the project folder:
+   ```bash
+   python Main.py
+   ```
