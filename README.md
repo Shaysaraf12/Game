@@ -1,15 +1,17 @@
 # Escape Room RL Game 🕹️
 
-A Python/Pygame **Escape Room** game demonstrating **Reinforcement Learning algorithms**.
+A Python/Pygame **Escape Room** game that simulates **reinforcement learning**: an agent learns to escape each room by trial and error, guided by rewards and penalties.
+
+The game has four rooms, and each one is solved by a different algorithm, so you can see how each approach learns and behaves.
 
 ---
 
 ## Features
 - Rooms implementing different RL algorithms:
   - **Dynamic Programming**
+  - **SARSA**
   - **Q-Learning**
-  - **DQN (Deep Q-Network)**
-  - **Replay Buffer**
+  - **DQN (Deep Q-Network)** with a replay buffer
 - Navigate a 10x10 grid with traps, goals, and special cells.
 - Visualizes learned policies with arrows.
 
